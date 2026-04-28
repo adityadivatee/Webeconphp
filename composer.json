@@ -1,0 +1,23 @@
+{
+    "name": "webecon/sdk",
+    "description": "Official Webecon PHP SDK for high-performance animated icons.",
+    "type": "library",
+    "version": "17.2.6",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Aditya Divte Production",
+            "email": "support@adityadivte.com",
+            "homepage": "https://adityadivte.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Webecon\\": "src/"
+        }
+    },
+    "keywords": ["icons", "animated", "webecon", "sdk"]
+}
